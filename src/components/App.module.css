@@ -1,0 +1,9 @@
+.app {
+  display: grid;
+  grid-template-columns: auto minmax(320px, 1200px) auto;
+  grid-template-areas: ". appContainer .";
+}
+
+.appContainer {
+  grid-area: appContainer;
+}

@@ -1,0 +1,41 @@
+.orderItems {
+  background-color: rgba(15, 190, 27, 0.082);
+  border: 1px solid rgba(0, 0, 0, 0.372);
+  margin-bottom: 15px;
+  padding: 10px;
+  border-radius: 5px;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: baseline;
+}
+
+.headerOrderList {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  align-items: baseline;
+}
+
+.btn {
+  width: 170px;
+  height: 50px;
+  border: none;
+  border-radius: 5px;
+  background-color: rgba(2, 58, 6, 0.58);
+
+  color: white;
+  transition: all 0.2s;
+}
+
+.btn:hover {
+  background-color: rgba(0, 18, 2, 0.58);
+}
+
+.total {
+  font-size: 20px;
+}
+
+@media (max-width: 600px) {
+  .headerOrderList {
+    grid-template-columns: 1fr 1fr;
+  }
+}

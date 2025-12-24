@@ -1,0 +1,32 @@
+.card {
+  background-color: rgba(0, 0, 0, 0.082);
+  border: 1px solid rgba(0, 0, 0, 0.372);
+  margin-bottom: 15px;
+  padding: 10px;
+  border-radius: 5px;
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  align-items: baseline;
+}
+
+.btn {
+  background-color: rgb(42, 118, 189);
+  border: none;
+  padding: 5px;
+  width: 150px;
+  cursor: pointer;
+  height: 30px;
+  border-radius: 5px;
+  color: white;
+  transition: all 0.2s;
+}
+
+.btn:hover {
+  background-color: rgb(29, 85, 137);
+}
+
+@media (max-width: 600px) {
+  .card {
+    grid-template-columns: 1fr;
+  }
+}
